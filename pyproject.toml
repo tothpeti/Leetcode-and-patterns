@@ -1,0 +1,10 @@
+[project]
+name = "leetcode-and-patterns"
+version = "0.1"
+requires-python = ">=3.9"
+
+[dependency-groups]
+dev = ["pytest>=8.4.1"]
+
+[tool.pytest.ini_options]
+python_files = "*.py"
