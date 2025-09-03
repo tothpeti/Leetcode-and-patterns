@@ -1,4 +1,5 @@
 
+# Check if word is palindrome. Filter out non-alphanumeric characters
 def is_palindrome_valid(word: str) -> bool:
     word = "".join(ch for ch in word if ch.isalnum())
 
@@ -8,7 +9,7 @@ def is_palindrome_valid(word: str) -> bool:
     left = 0
     right = len(word) - 1
 
-    while left <= right:
+    while left < right:
         if word[left] != word[right]:
             return False
 
